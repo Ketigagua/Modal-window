@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(245, 75, 13);
+}
+h1 {
+  color: white;
+  font-size: 38px;
+  letter-spacing: 2px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  margin: 0 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #222;
+}
+
+button {
+  border: 1px solid orangered;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  color: orangered;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: orangered;
+  color: white;
+  border: 1px solid white;
+  cursor: pointer;
+}
